@@ -20,7 +20,7 @@ When I first started building Shiny apps I found myself investing large amounts 
 
 <br>
 
-I hope you find this document useful. If you feel I can be of any help or if you would like to discuss further any of this content please feel free to reach out. You can contact me through my [twitter](https://twitter.com/jfernandez__) account. Likewise, if you have any feedback to improve this document (be it via missing resources or code examples) please do not hesitate to let me know.
+I hope you find this document useful. If you feel I can be of any help or if you would like to discuss further any of this content please feel free to reach out. You can contact me through my [@the_hidden_game](https://x.com/the_hidden_game) account. Likewise, if you have any feedback to improve this document (be it via missing resources or code examples) please do not hesitate to let me know.
 
 Best,  
 Jose Fernandez
